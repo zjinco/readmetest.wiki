@@ -52,20 +52,11 @@
     yum list postgis\*  
     yum install postgis2\_93.x86\_64 postgis2\_93-client.x86\_64pos postgis2\_93-devel.x86\_64 postgis2\_93-docs.x86\_64 postgis2\_93-utils.x86\_64  
 # 加载POSTGIS插件  
-## 切换postgres用户  
 
     su postgres  
-## 进入根目录  
-
     cd /  
-## 启动数据库  
-
     /usr/pgsql-9.3/bin/pg\_ctl -D /usr/pgsql-9.3/data start  
-## 进入数据库  
-
     psql  
-## 创建数据库  
-
     create database postgis;  
     \c postgis;  
     create extension postgis;  
