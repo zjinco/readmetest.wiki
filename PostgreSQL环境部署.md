@@ -1,7 +1,7 @@
 # 使用PostgreSQL源  
 ## 设置代理  
 
-    wget http://yum.postgresql.org/9.3/redhat/rhel-6-x86\_64/pgdg-centos93-9.3-3.noarch.rpm  
+    wget http://yum.postgresql.org/9.3/redhat/rhel-6-x86_64/pgdg-centos93-9.3-3.noarch.rpm  
 ## 安装yum源  
 
     rpm -ivh pgdg-centos93-9.3-3.noarch.rpm  
